@@ -13,5 +13,5 @@ cards:
       - Automation systems engineer by day
       - Home-labber by night
     facts:
-      Work: Automation systems
-      Home: Homelab on NixOS
+      Work: Develop test and measurement systems
+      Home: NixOS Homelab
