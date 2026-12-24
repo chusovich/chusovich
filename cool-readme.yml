@@ -1,6 +1,6 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: chusovich
-show: [about, languages, summary, contributions]
+show: [about, languages, summary, weekly]
 count:
   private: true
   orgs: true
