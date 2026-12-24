@@ -12,8 +12,8 @@
 </p>
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chusovich/chusovich/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/chusovich/chusovich/cards/contributions-light.svg" width="400" alt="Notable contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chusovich/chusovich/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/chusovich/chusovich/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
 </picture>
 </p>
 <!-- cool-readme:end -->
