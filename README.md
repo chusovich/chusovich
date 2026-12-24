@@ -1,24 +1,35 @@
 Hi, I’m @chusovich
 I'm an automation systems engineer by day and home-labber by night
 
-## NixOS Configs and Flakes
-- [nix-core](https://github.com/chusovich/nix-core) - Flake for common services used across all my NixOS servers
-- [argus](https://github.com/chusovich/argus) - Raspberry Pi 4 IP-camera using Nix 
-- [atlas](https://github.com/chusovich/atlas) - Raspberry Pi 4 nix server
-- [mnemosyne](https://github.com/chusovich/mnemosyne) - media server (Immich, Jellyfin, Paperless)
-- [ajax](https://github.com/chusovich/ajax) - NixOS config for my personal laptop
-- [zeus](https://github.com/chusovich/zeus) - primary app server for my homelab
-
-## Home Automation
-- [esphome-reuse](https://github.com/chusovich/esphome-reuse) - common configs for my esphome devices
-- [ignition-maker-custom](https://github.com/chusovich/ignition-maker-custom) - custom ignition docker image for maker editon with mqtt modules
-
-## PCBs 
-- [KiCad Libraries](https://github.com/chusovich/KiCad-Libraries) - KiCad reuse components
-- [Shifty LED](https://github.com/chusovich/Shifty-LED) - LED board built only using JLCPCB basic components
-- [ESP32-C3 MicroMod Processor](https://github.com/chusovich/ESP32-C3-MicroMod-Processor) - ESP32-C3 in the MicroMod form factor
-- [POE MicroMod Function Board](https://github.com/chusovich/POE-MicroMod-Function-Board) - POE board for the MicroMod Ecosystem
-- [ESP32-S3 MicroMod Processor](https://github.com/chusovich/ESP32-S3-MicroMod-Processor) - ESP43-S3 in the MicroMod form factor
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chusovich/chusovich/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/chusovich/chusovich/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chusovich/chusovich/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/chusovich/chusovich/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chusovich/chusovich/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/chusovich/chusovich/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chusovich/chusovich/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/chusovich/chusovich/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chusovich/chusovich/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/chusovich/chusovich/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+</p>
+<!-- cool-readme:end -->
 
 <!---
 chusovich/chusovich is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
