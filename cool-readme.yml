@@ -6,3 +6,12 @@ count:
   orgs: true
 look:
   style: classic
+cards:
+  about:
+    headline: Hi, I'm *chusovich*
+    lines:
+      - Automation systems engineer by day
+      - Home-labber by night
+    facts:
+      Work: Automation systems
+      Home: Homelab on NixOS
